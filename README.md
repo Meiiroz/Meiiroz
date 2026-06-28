@@ -93,6 +93,4 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Hunter%20Profile-Online-00C853?style=for-the-badge" />
-
 </div>
