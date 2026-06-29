@@ -68,7 +68,7 @@
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Meiiroz\&show_icons=true\&theme=merko\&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Meiiroz&show_icons=true&theme=dark)
 
 </div>
 
